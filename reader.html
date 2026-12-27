@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read, Then Play</title>
+  <link rel="stylesheet" href="reader.css">
+</head>
+<body>
+  <header class="top">
+    <div class="logo"><i class="checker"></i>Read<b>/</b>Play <small id="version"></small></div>
+    <div class="clock"><span id="date"></span><span class="pill">New day in <strong id="countdown"></strong></span></div>
+  </header>
+
+  <main>
+    <section class="bento">
+      <div class="tile hero">
+        <div class="hero-text">
+          <p class="kicker" id="kicker">Today's ritual</p>
+          <h1 id="headline">Read first.<br>Play after.</h1>
+          <p id="sub" class="sub"></p>
+          <button id="knock" class="btn dark" hidden>Knock knock</button>
+          <p id="reply" role="status"></p>
+        </div>
+        <svg class="jars" viewBox="0 0 320 300" aria-hidden="true">
+          <g transform="translate(20 70) rotate(-14 40 90)"><g class="jar j1">
+            <rect x="14" y="0" width="52" height="24" rx="7" fill="#4a1fb8"/><rect y="18" width="80" height="170" rx="18" fill="#6c35f0"/>
+            <text transform="translate(52 170) rotate(-90)" fill="#fff">PREP</text>
+            <g class="eyes"><path d="M16 46q8 8 16 0M48 46q8 8 16 0"/></g></g></g>
+          <g transform="translate(104 24) rotate(5 40 100)"><g class="jar j2">
+            <rect x="14" y="0" width="52" height="24" rx="7" fill="#92b81c"/><rect y="18" width="80" height="200" rx="18" fill="#c9f24a"/>
+            <text transform="translate(52 200) rotate(-90)" fill="#15131a">STACK</text>
+            <g class="eyes dk"><path d="M16 46q8 8 16 0M48 46q8 8 16 0"/></g></g></g>
+          <g transform="translate(196 62) rotate(15 40 90)"><g class="jar j3">
+            <rect x="14" y="0" width="52" height="24" rx="7" fill="#1891ba"/><rect y="18" width="80" height="176" rx="18" fill="#49c8f2"/>
+            <text transform="translate(52 176) rotate(-90)" fill="#15131a">PULSE</text>
+            <g class="eyes dk"><path d="M16 46q8 8 16 0M48 46q8 8 16 0"/></g></g></g>
+          <g class="zzz"><text x="232" y="46">z</text><text x="256" y="30">z</text><text x="282" y="18">Z</text></g>
+        </svg>
+        <i class="flag"></i>
+      </div>
+
+      <div class="tile stats">
+        <h2>By the <em>numbers</em></h2>
+        <dl>
+          <div><dt id="stat-chances">4</dt><dd>chances left</dd></div>
+          <div><dt id="stat-read">0</dt><dd>minutes read today</dd></div>
+          <div><dt id="stat-streak">0</dt><dd>day streak</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="tile lineup">
+      <h2>The <em>lineup</em></h2>
+      <ul id="slots"></ul>
+      <button id="not-game" class="link" hidden></button>
+    </section>
+
+    <p id="notice" role="status"></p>
+    <h2 class="section" id="list-title">Today's <em>reads</em></h2>
+    <ul id="picks"></ul>
+  </main>
+  <script type="module" src="reader.js"></script>
+</body>
+</html>
