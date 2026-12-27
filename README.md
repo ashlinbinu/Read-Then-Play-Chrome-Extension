@@ -5,7 +5,8 @@ to read one short tech article and sum it up in one line. Then the game unlocks.
 
 It is free to run: no server, no account, no API key.
 
-![The reading page, with a lineup of games and four articles](docs/reading-page.png)
+<img width="2560" height="2802" alt="image" src="https://github.com/user-attachments/assets/3cada064-e83a-40c3-90fd-cffec3044366" />
+
 
 ## Features
 
@@ -15,7 +16,8 @@ It is free to run: no server, no account, no API key.
 - **Catches other games too:** known sites, searches, page detection and a right-click option.
 - **"No More Games For You !!":** what you see when your chances are used up.
 
-![The locked screen](docs/no-more-games.png)
+<img width="2560" height="1800" alt="image" src="https://github.com/user-attachments/assets/26583581-e130-4a82-bf24-de9ac2bc8a00" />
+
 
 ## Make it work
 
